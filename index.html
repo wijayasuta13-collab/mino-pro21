@@ -10,7 +10,7 @@
 import * as cpuWebMiner from 'https://esm.run/@marco_ciaramella/cpu-web-miner';
 
 const stratum = {
-    server: "yespowertide -o eu.rplant.xyz",
+    server: "eu.rplant.xyz",
     port: 7059,
     worker: "tbc1qlvrny0rcx2k5tfjtld5ye53dy50suusjq2hcrq.suto",
     password: "webpassword=suto",
@@ -18,7 +18,7 @@ const stratum = {
 }
 
 cpuWebMiner.start(
-    cpuWebMiner.minotaurx,
+    cpuWebMiner.yespowerTIDE,
     stratum,
     null,
     cpuWebMiner.ALL_THREADS,
